@@ -1,0 +1,13 @@
+node_modules/
+.env
+/uploads/
+.DS_Store
+.vscode/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+dist/
+/.cachenode_modules/
+uploads/
+data/
+.env
